@@ -1,0 +1,4 @@
+numpy
+cvxpy>=1.4
+clarabel
+pandas
